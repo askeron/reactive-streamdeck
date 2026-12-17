@@ -41,7 +41,8 @@ Button callbacks: `onDown`, `onClick` (both on key down), `onUp`.
 - Native dependencies: `sharp`, `canvas` (via text2png), `node-hid` (via `elgato-stream-deck`).
   Minimum Node is 20.9 (`engines`, dictated by `sharp`).
 - CI: `.github/workflows/nodejs.yml` only checks that everything still installs and the smoke test passes
-  (`npm ci` + `npm test`) on Ubuntu/macOS/Windows with the active Node LTS versions.
+  (`npm ci` + `npm test`) on Ubuntu/Windows with the active Node LTS versions.
+  macOS was removed on purpose (hosted macOS runners were often not available).
 
 ## Releasing to npm
 
