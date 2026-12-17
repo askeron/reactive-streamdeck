@@ -123,5 +123,5 @@ async function fileExists(filePath) {
 module.exports = {
     getIconRawBuffer,
     getIconSharp,
-    getIconBufferBlank: (async (iconsize) => getIconBuffer({type: "blank"}, iconsize)),
+    getIconBufferBlank: (async (iconsize) => getIconRawBuffer({type: "blank"}, iconsize)),
 }
